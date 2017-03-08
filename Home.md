@@ -22,6 +22,12 @@ Visual Studio Code是一个轻量但功能强大的代码编辑器，适用于Wi
 
 koala是一个前端预处理器语言图形编译工具，支持Less、Sass、Compass、CoffeeScript，帮助web开发者更高效地使用它们进行开发。跨平台运行，完美兼容windows、linux、mac，免费使用。
 
+[TinyPNG](https://tinypng.com/)
+
+非常棒的一个在线压缩图片的网站，在图片大小和画质之间达到一种完美的平衡。
+
+> 其他开发神器后期补上
+
 ## 命令行工具
 
 [Cmder](http://cmder.net/)
@@ -31,6 +37,11 @@ Cmder是一款Windows环境下非常简洁美观易用的cmd替代者，同时�
 [Git](https://git-scm.com/downloads)
 
 Git是目前世界上最先进的分布式版本控制系统，与它配套使用的Git工具也有不俗的表现。
+
+## 项目组织图（部分）
+项目开发遵循“**从大到小**，**自顶向下**”的原则，前期规划好页面模块，会使开发思路非常清晰。
+
+![项目组织图](https://sinacloud.net/vue-wechat/images/vue-WeChat-chart.png)
 
 ## 运行项目
 
