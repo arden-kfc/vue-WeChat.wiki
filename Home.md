@@ -9,7 +9,7 @@
 * [vue-router2.0 中文文档](http://router.vuejs.org/zh-cn/)
 
 ## 开发工具
-> 不需纠结哪个工具更好，自己用起来顺手很重要 
+
 
 [VS Code](https://code.visualstudio.com/docs) 
 
@@ -26,6 +26,8 @@ koala是一个前端预处理器语言图形编译工具，支持Less、Sass、C
 [TinyPNG](https://tinypng.com/)
 
 非常棒的一个在线压缩图片的网站，在图片大小和画质之间达到一种完美的平衡。
+
+> 不需纠结哪个工具更好，自己用起来顺手很重要 
 
 > 其他开发神器后期补上
 
