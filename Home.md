@@ -6,6 +6,7 @@
 * [Sass 中文指南](http://www.sass.hk/guide/)
 * [Vuex2.0 中文文档](https://vuex.vuejs.org/zh-cn/)
 * [Vuex2.0 英文文档](https://vuex.vuejs.org/en/)
+* [vue-router2.0 中文文档](http://router.vuejs.org/zh-cn/)
 
 ## 开发工具
 > 不需纠结哪个工具更好，自己用起来顺手很重要 
@@ -46,12 +47,14 @@ Git是目前世界上最先进的分布式版本控制系统，与它配套使�
 ## 运行项目
 
 ```bash
-git https://github.com/zhaohaodang/vue-WeChat.git
+git clone https://github.com/zhaohaodang/vue-WeChat.git
 cd vue-WeChat
 npm install
 npm run dev //开发环境
 npm run build //生产环境
 ```
+> 建议使用 [淘宝 NPM 镜像](https://npm.taobao.org/)
+
 > 运行npm run dev命令，会自动打开浏览器访问http://localhost:8888/，本项目端口号已修改为8888，可在/config/index.js再次修改
 
 ## 问题反馈
