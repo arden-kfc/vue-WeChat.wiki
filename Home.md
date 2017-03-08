@@ -1,6 +1,6 @@
 欢迎浏览 vue-WeChat wiki
 ## 知识储备
-* [Vue.js2.0 英文文档](https://vuejs.org/)
+* [Vue.js2.0 英文文档](https://vuejs.org/){:target="_blank"}
 * [Vue.js2.0 中文文档](https://vuefe.cn/v2/guide/)
 * [Webpack 中文指南](http://webpackdoc.com/)
 * [Sass 中文指南](http://www.sass.hk/guide/)
