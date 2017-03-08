@@ -19,6 +19,6 @@ git push origin master                               # 将当前分支push到远
 
 git pull origin master                               # 获取远程分支master并merge到当前分支
 
-git reset --hard HEAD                                # 将当前版本重置为HEAD（通常用于merge失败回退）
+git reset --hard HEAD                                # 将当前版本重置为HEAD（通常用于回退）
 
 ```
